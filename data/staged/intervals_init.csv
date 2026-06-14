@@ -1,0 +1,2 @@
+date,session_key,interval,meeting_key,gap_to_leader,driver_number,gap_to_leader_s,lapped
+2024-06-23 12:07:27.798000+00:00,9539,0.0,1238,0.0,4,0.0,False

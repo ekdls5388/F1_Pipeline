@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Large/generated data
+data/cache/
+data/events.pkl
+data/raw/telemetry_all.csv
+data/staged/telemetry.csv
+
+# Pipeline runtime output
+dw/live/*
+!dw/live/.gitkeep
+logs/
+checkpoints/
+
+# Notebook caches/build artifacts
+notebooks/fastf1_cache/
+notebooks/dw/
+notebooks/dm/

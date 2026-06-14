@@ -1,0 +1,21 @@
+DriverNumber,Abbreviation,TeamName,GridPosition,Position,Status,Points
+1,VER,Red Bull Racing,2.0,1.0,Finished,25.0
+4,NOR,McLaren,1.0,2.0,Finished,19.0
+44,HAM,Mercedes,3.0,3.0,Finished,15.0
+63,RUS,Mercedes,4.0,4.0,Finished,12.0
+16,LEC,Ferrari,5.0,5.0,Finished,10.0
+55,SAI,Ferrari,6.0,6.0,Finished,8.0
+81,PIA,McLaren,9.0,7.0,Finished,6.0
+11,PER,Red Bull Racing,11.0,8.0,Finished,4.0
+10,GAS,Alpine,7.0,9.0,Finished,2.0
+31,OCO,Alpine,8.0,10.0,Finished,1.0
+27,HUL,Haas F1 Team,13.0,11.0,Finished,0.0
+14,ALO,Aston Martin,10.0,12.0,Lapped,0.0
+24,ZHO,Kick Sauber,15.0,13.0,Lapped,0.0
+18,STR,Aston Martin,14.0,14.0,Lapped,0.0
+3,RIC,RB,18.0,15.0,Lapped,0.0
+77,BOT,Kick Sauber,12.0,16.0,Lapped,0.0
+20,MAG,Haas F1 Team,16.0,17.0,Lapped,0.0
+23,ALB,Williams,20.0,18.0,Lapped,0.0
+22,TSU,RB,17.0,19.0,Lapped,0.0
+2,SAR,Williams,19.0,20.0,Lapped,0.0
